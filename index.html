@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CP Soluções — Soluções Técnicas. Qualidade Profissional.</title>
+<meta name="description" content="CP Soluções: reparação, manutenção e assistência técnica a equipamentos e instalações em Luanda, Talatona. Peça já o seu orçamento.">
+<meta name="keywords" content="reparação fornos, manutenção industrial, assistência técnica, Luanda, Talatona, CP Soluções, equipamentos comerciais">
+<meta name="author" content="CP Soluções">
+<meta property="og:title" content="CP Soluções — Soluções Técnicas. Qualidade Profissional.">
+<meta property="og:description" content="Reparação, manutenção e assistência técnica a equipamentos e instalações. Luanda, Talatona.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="images/hero.jpg">
+<link rel="icon" type="image/png" href="images/logo.png">
+<style>
+:root{
+  --preto:#151719; --preto2:#0B0D0F; --laranja:#F47721; --laranja2:#FF963D;
+  --metal:#8B9298; --branco:#FFFFFF; --cartao:#1b1e21; --borda:#2a2e33;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif;background:var(--preto2);color:var(--branco);line-height:1.65;overflow-x:hidden;}
+a{text-decoration:none;color:inherit;}
+img{max-width:100%;display:block;}
+.container{max-width:1200px;margin:0 auto;padding:0 24px;}
+section{padding:92px 0;position:relative;}
+h2.titulo{font-size:2.3rem;font-weight:800;letter-spacing:.5px;text-transform:uppercase;margin-bottom:10px;line-height:1.1;}
+h2.titulo span{color:var(--laranja);}
+.sub-titulo{color:var(--metal);max-width:620px;margin-bottom:48px;font-size:1.05rem;}
+.centro{text-align:center;}
+.centro .sub-titulo{margin-left:auto;margin-right:auto;}
+.linha-tec{width:64px;height:4px;background:var(--laranja);border-radius:2px;margin-bottom:22px;}
+.centro .linha-tec{margin-left:auto;margin-right:auto;}
+.btn{display:inline-flex;align-items:center;gap:9px;background:var(--laranja);color:#fff;padding:14px 30px;border-radius:6px;font-weight:700;font-size:.95rem;letter-spacing:.5px;text-transform:uppercase;border:none;cursor:pointer;transition:background .2s,transform .15s,box-shadow .2s;}
+.btn:hover{background:var(--laranja2);transform:translateY(-2px);box-shadow:0 10px 24px rgba(244,119,33,.3);}
+.btn.linha{background:transparent;border:2px solid var(--laranja);color:var(--laranja);}
+.btn.linha:hover{background:var(--laranja);color:#fff;}
+.btn.wpp{background:#25D366;}
+.btn.wpp:hover{background:#1ebe5a;}
+/* HEADER */
+header{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(11,13,15,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--borda);transition:background .3s;}
+.nav{display:flex;align-items:center;justify-content:space-between;height:76px;}
+.logo{display:flex;align-items:center;gap:12px;font-weight:800;font-size:1.25rem;letter-spacing:.5px;}
+.logo img{height:46px;width:auto;background:#fff;border-radius:8px;padding:4px;}
+.logo b{color:var(--laranja);}
+nav.menu ul{display:flex;gap:30px;list-style:none;align-items:center;}
+nav.menu a{font-size:.92rem;font-weight:600;color:var(--branco);letter-spacing:.4px;transition:color .2s;position:relative;}
+nav.menu a::after{content:"";position:absolute;left:0;bottom:-6px;width:0;height:2px;background:var(--laranja);transition:width .25s;}
+nav.menu a:hover{color:var(--laranja);}
+nav.menu a:hover::after{width:100%;}
+.menu-btn{display:none;background:none;border:none;color:#fff;font-size:1.7rem;cursor:pointer;}
+.header-cta{display:inline-flex;}
+
+/* HERO */
+.hero{min-height:100vh;display:flex;align-items:center;position:relative;background:linear-gradient(rgba(11,13,15,.72),rgba(11,13,15,.82)),url('images/hero.jpg') center/cover no-repeat fixed;padding-top:76px;}
+.hero .selo{display:inline-block;border:1px solid var(--laranja);color:var(--laranja);padding:6px 16px;border-radius:30px;font-size:.78rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;margin-bottom:22px;}
+.hero h1{font-size:4rem;font-weight:900;line-height:1.05;letter-spacing:1px;margin-bottom:10px;}
+.hero h1 b{color:var(--laranja);}
+.hero .slogan{font-size:1.5rem;font-weight:700;color:var(--laranja2);letter-spacing:1px;text-transform:uppercase;margin-bottom:22px;}
+.hero p.apoio{font-size:1.12rem;color:#d6dadf;max-width:620px;margin-bottom:34px;}
+.hero-acoes{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:46px;}
+.hero-pills{display:flex;gap:14px;flex-wrap:wrap;}
+.pill{display:flex;align-items:center;gap:10px;background:rgba(27,30,33,.7);border:1px solid var(--borda);border-radius:10px;padding:14px 20px;font-size:.9rem;font-weight:600;}
+.pill .ic{color:var(--laranja);font-size:1.3rem;}
+
+/* CARROSSEL */
+.carrossel-sec{background:var(--preto);padding-top:72px;padding-bottom:72px;}
+.carrossel{position:relative;max-width:1000px;margin:0 auto;border-radius:14px;overflow:hidden;border:1px solid var(--borda);box-shadow:0 20px 50px rgba(0,0,0,.5);}
+.slides{position:relative;width:100%;aspect-ratio:16/9;}
+.slide{position:absolute;inset:0;opacity:0;transition:opacity .8s ease;}
+.slide img{width:100%;height:100%;object-fit:cover;}
+.slide.ativo{opacity:1;}
+.slide .legenda{position:absolute;left:0;right:0;bottom:0;padding:40px 30px 24px;background:linear-gradient(transparent,rgba(11,13,15,.9));font-size:1.05rem;font-weight:600;}
+.slide .legenda b{color:var(--laranja);display:block;font-size:.8rem;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:4px;}
+.car-btn{position:absolute;top:50%;transform:translateY(-50%);background:rgba(11,13,15,.6);border:1px solid var(--borda);color:#fff;width:48px;height:48px;border-radius:50%;font-size:1.4rem;cursor:pointer;z-index:5;transition:background .2s;display:flex;align-items:center;justify-content:center;}
+.car-btn:hover{background:var(--laranja);}
+.car-prev{left:16px;}
+.car-next{right:16px;}
+.car-dots{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);display:flex;gap:10px;z-index:5;}
+.dot{width:12px;height:12px;border-radius:50%;background:rgba(255,255,255,.4);border:none;cursor:pointer;transition:background .2s,transform .2s;}
+.dot.ativo{background:var(--laranja);transform:scale(1.2);}
+
+/* SOBRE */
+.sobre .grid2{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;}
+.sobre .img-wrap{border-radius:14px;overflow:hidden;border:1px solid var(--borda);position:relative;}
+.sobre .img-wrap::after{content:"";position:absolute;inset:0;border:3px solid var(--laranja);border-radius:14px;transform:translate(14px,14px);z-index:-1;}
+.sobre p{color:#c9ced3;margin-bottom:16px;}
+
+/* SERVIÇOS */
+.servicos{background:var(--preto);}
+.grid-serv{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;}
+.card{background:var(--cartao);border:1px solid var(--borda);border-radius:12px;overflow:hidden;transition:transform .25s,border-color .25s;display:flex;flex-direction:column;}
+.card:hover{transform:translateY(-8px);border-color:var(--laranja);}
+.card .ic-serv{width:60px;height:60px;border-radius:12px;background:rgba(244,119,33,.12);color:var(--laranja);display:flex;align-items:center;justify-content:center;font-size:1.7rem;margin:24px 24px 0;}
+.card h3{padding:16px 24px 8px;font-size:1.15rem;}
+.card p{padding:0 24px;color:var(--metal);font-size:.94rem;flex-grow:1;}
+.card .mais{padding:16px 24px 24px;}
+.card .mais a{color:var(--laranja);font-weight:700;font-size:.88rem;letter-spacing:.5px;text-transform:uppercase;display:inline-flex;align-items:center;gap:6px;transition:gap .2s;}
+.card .mais a:hover{gap:12px;}
+/* GALERIA */
+.galeria .grid-gal{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;}
+.gal-item{position:relative;border-radius:10px;overflow:hidden;border:1px solid var(--borda);aspect-ratio:4/3;cursor:pointer;}
+.gal-item img{width:100%;height:100%;object-fit:cover;transition:transform .4s;}
+.gal-item:hover img{transform:scale(1.08);}
+.gal-item .cap{position:absolute;inset:0;background:linear-gradient(transparent 45%,rgba(11,13,15,.9));display:flex;align-items:flex-end;padding:16px;opacity:0;transition:opacity .3s;}
+.gal-item:hover .cap{opacity:1;}
+.gal-item .cap span{font-weight:700;font-size:.9rem;}
+.gal-item .cap b{display:block;color:var(--laranja);font-size:.72rem;letter-spacing:1px;text-transform:uppercase;}
+/* lightbox CSS-only */
+.lightbox{position:fixed;inset:0;background:rgba(0,0,0,.92);display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;transition:opacity .3s;z-index:200;padding:30px;}
+.lightbox:target{opacity:1;visibility:visible;}
+.lightbox img{max-width:90%;max-height:85vh;border-radius:8px;border:1px solid var(--borda);}
+.lightbox .fechar{position:absolute;top:24px;right:34px;color:#fff;font-size:2.4rem;font-weight:300;}
+.nota-gal{text-align:center;color:var(--metal);font-size:.86rem;margin-top:26px;font-style:italic;}
+
+/* PORQUE ESCOLHER */
+.porque{background:var(--preto);}
+.grid-porque{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
+.pq{display:flex;gap:16px;background:var(--cartao);border:1px solid var(--borda);border-radius:12px;padding:24px;}
+.pq .ic{flex-shrink:0;width:48px;height:48px;border-radius:10px;background:rgba(244,119,33,.12);color:var(--laranja);display:flex;align-items:center;justify-content:center;font-size:1.4rem;}
+.pq b{display:block;margin-bottom:4px;font-size:1.02rem;}
+.pq span{color:var(--metal);font-size:.9rem;}
+
+/* COMO FUNCIONA */
+.passos{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;}
+.passo{text-align:center;background:var(--cartao);border:1px solid var(--borda);border-radius:12px;padding:34px 22px;position:relative;}
+.passo .n{width:56px;height:56px;border-radius:50%;background:var(--laranja);color:#fff;font-size:1.5rem;font-weight:800;display:flex;align-items:center;justify-content:center;margin:0 auto 18px;}
+.passo h3{font-size:1.05rem;letter-spacing:.5px;text-transform:uppercase;margin-bottom:8px;}
+.passo p{color:var(--metal);font-size:.9rem;}
+
+/* ORCAMENTO FORM */
+.orcamento{background:var(--preto);}
+.form-grid-wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:46px;align-items:start;}
+.form-info h3{font-size:1.4rem;margin-bottom:14px;}
+.form-info p{color:#c9ced3;margin-bottom:22px;}
+.form-info .pill{margin-bottom:12px;}
+form.orc{background:var(--cartao);border:1px solid var(--borda);border-radius:14px;padding:34px;}
+.fg{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+form.orc label{display:block;font-size:.84rem;font-weight:600;margin-bottom:6px;color:#d6dadf;}
+form.orc .req{color:var(--laranja);}
+form.orc input,form.orc select,form.orc textarea{width:100%;padding:12px 14px;background:var(--preto2);border:1px solid var(--borda);border-radius:7px;color:#fff;font-size:.94rem;font-family:inherit;margin-bottom:16px;transition:border-color .2s;}
+form.orc input:focus,form.orc select:focus,form.orc textarea:focus{outline:none;border-color:var(--laranja);}
+form.orc input::placeholder,form.orc textarea::placeholder{color:#6b7177;}
+form.orc .full{grid-column:1 / -1;}
+form.orc textarea{resize:vertical;min-height:110px;}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:.84rem;color:var(--metal);margin-bottom:18px;}
+.consent input{width:auto;margin:4px 0 0;}
+.consent a{color:var(--laranja);text-decoration:underline;}
+
+/* CONTACTOS */
+.contactos .grid2{display:grid;grid-template-columns:1fr 1fr;gap:40px;}
+.info-list{display:flex;flex-direction:column;gap:14px;}
+.info-item{display:flex;gap:16px;align-items:center;background:var(--cartao);border:1px solid var(--borda);border-radius:12px;padding:18px 22px;transition:border-color .2s;}
+.info-item:hover{border-color:var(--laranja);}
+.info-item .ic{width:48px;height:48px;border-radius:10px;background:rgba(244,119,33,.12);color:var(--laranja);display:flex;align-items:center;justify-content:center;font-size:1.3rem;flex-shrink:0;}
+.info-item b{display:block;font-size:.78rem;letter-spacing:1px;text-transform:uppercase;color:var(--metal);}
+.info-item span,.info-item a{font-size:1.02rem;font-weight:600;}
+.mapa-box{border-radius:14px;overflow:hidden;border:1px solid var(--borda);min-height:340px;}
+.mapa-box iframe{width:100%;height:100%;min-height:340px;border:0;filter:grayscale(.3) contrast(1.05);}
+
+/* FAQ */
+.faq{background:var(--preto);}
+.faq-wrap{max-width:820px;margin:0 auto;}
+details{background:var(--cartao);border:1px solid var(--borda);border-radius:10px;margin-bottom:14px;overflow:hidden;}
+details summary{padding:20px 24px;font-weight:700;font-size:1rem;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;}
+details summary::-webkit-details-marker{display:none;}
+details summary::after{content:"+";color:var(--laranja);font-size:1.6rem;font-weight:300;transition:transform .2s;}
+details[open] summary::after{transform:rotate(45deg);}
+details .resp{padding:0 24px 22px;color:var(--metal);font-size:.95rem;}
+
+/* FOOTER */
+footer{background:var(--preto2);border-top:1px solid var(--borda);padding:60px 0 24px;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;margin-bottom:40px;}
+.foot-col h4{font-size:.82rem;letter-spacing:1.5px;text-transform:uppercase;color:var(--laranja);margin-bottom:18px;}
+.foot-col ul{list-style:none;}
+.foot-col li{margin-bottom:10px;}
+.foot-col a{color:#c9ced3;font-size:.92rem;transition:color .2s;}
+.foot-col a:hover{color:var(--laranja);}
+.foot-logo{display:flex;align-items:center;gap:12px;margin-bottom:16px;font-weight:800;font-size:1.3rem;}
+.foot-logo img{height:48px;background:#fff;border-radius:8px;padding:4px;}
+.foot-desc{color:var(--metal);font-size:.92rem;max-width:320px;}
+.foot-bottom{border-top:1px solid var(--borda);padding-top:22px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;color:var(--metal);font-size:.85rem;}
+.foot-bottom a{color:var(--metal);}
+.foot-bottom a:hover{color:var(--laranja);}
+
+/* WHATSAPP FLUTUANTE */
+.wpp-float{position:fixed;bottom:24px;right:24px;z-index:150;display:flex;align-items:center;gap:10px;background:#25D366;color:#fff;padding:14px 20px;border-radius:40px;font-weight:700;font-size:.92rem;box-shadow:0 8px 24px rgba(37,211,102,.4);transition:transform .2s;}
+.wpp-float:hover{transform:scale(1.05);}
+.wpp-float .ic{font-size:1.4rem;}
+
+/* RESPONSIVO */
+@media(max-width:980px){
+  .grid-serv,.grid-porque{grid-template-columns:repeat(2,1fr);}
+  .grid-gal{grid-template-columns:repeat(2,1fr);}
+  .passos{grid-template-columns:repeat(2,1fr);}
+  .sobre .grid2,.form-grid-wrap,.contactos .grid2{grid-template-columns:1fr;}
+  .hero h1{font-size:2.8rem;}
+}
+@media(max-width:720px){
+  nav.menu{position:fixed;top:76px;right:0;left:0;background:var(--preto2);border-bottom:1px solid var(--borda);max-height:0;overflow:hidden;transition:max-height .3s;}
+  nav.menu.aberto{max-height:420px;}
+  nav.menu ul{flex-direction:column;gap:0;padding:10px 24px 20px;}
+  nav.menu li{width:100%;border-bottom:1px solid var(--borda);}
+  nav.menu a{display:block;padding:14px 0;}
+  .menu-btn{display:block;}
+  .header-cta{display:none;}
+  .grid-serv,.grid-porque,.grid-gal,.passos,.foot-grid{grid-template-columns:1fr;}
+  section{padding:64px 0;}
+  h2.titulo{font-size:1.8rem;}
+  .hero h1{font-size:2.3rem;}
+  .hero .slogan{font-size:1.15rem;}
+  .fg{grid-template-columns:1fr;}
+  .wpp-float span.txt{display:none;}
+}
+
+</style>
+</head>
+<body>
+<!-- HEADER -->
+<header>
+  <div class="container nav">
+    <a href="#inicio" class="logo"><img src="images/logo.png" alt="Logo CP Soluções"><span>CP <b>Soluções</b></span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    <nav class="menu" id="menu">
+      <ul>
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#sobre">Sobre nós</a></li>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#trabalhos">Trabalhos realizados</a></li>
+        <li><a href="#orcamento">Pedir orçamento</a></li>
+        <li><a href="#contactos">Contactos</a></li>
+      </ul>
+    </nav>
+    <a href="#orcamento" class="btn header-cta">Solicitar Orçamento</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="container">
+    <span class="selo">Assistência Técnica Profissional</span>
+    <h1>CP <b>Soluções</b></h1>
+    <div class="slogan">Soluções Técnicas. Qualidade Profissional.</div>
+    <p class="apoio">Reparação, manutenção e assistência técnica para equipamentos e instalações. Trabalhamos com profissionalismo, atenção ao detalhe e compromisso com cada cliente.</p>
+    <div class="hero-acoes">
+      <a href="#orcamento" class="btn">Solicitar Orçamento</a>
+      <a href="https://wa.me/244947773240?text=Ol%C3%A1%2C%20CP%20Solu%C3%A7%C3%B5es.%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20um%20servi%C3%A7o%20t%C3%A9cnico." class="btn wpp" target="_blank" rel="noopener"><span class="ic">●</span> Falar pelo WhatsApp</a>
+    </div>
+    <div class="hero-pills">
+      <div class="pill"><span class="ic">🔧</span> Serviços Técnicos</div>
+      <div class="pill"><span class="ic">⚡</span> Atendimento Rápido</div>
+      <div class="pill"><span class="ic">✔</span> Qualidade Profissional</div>
+    </div>
+  </div>
+</section>
+<!-- CARROSSEL -->
+<section class="carrossel-sec">
+  <div class="container">
+    <div class="carrossel" id="carrossel">
+      <div class="slides">
+        <div class="slide ativo"><img src="images/slide1.jpg" alt="Técnico a reparar equipamentos de cozinha e fornos industriais"><div class="legenda"><b>Reparação</b>Reparação de equipamentos de cozinha e fornos industriais</div></div>
+        <div class="slide"><img src="images/slide2.jpg" alt="Técnico a inspecionar quadros elétricos e instalações"><div class="legenda"><b>Instalações Elétricas</b>Inspeção de quadros elétricos, componentes e instalações</div></div>
+        <div class="slide"><img src="images/slide3.jpg" alt="Técnico a executar manutenção preventiva em equipamentos industriais"><div class="legenda"><b>Manutenção</b>Manutenção preventiva em equipamentos industriais</div></div>
+      </div>
+      <button class="car-btn car-prev" id="carPrev" aria-label="Imagem anterior">‹</button>
+      <button class="car-btn car-next" id="carNext" aria-label="Próxima imagem">›</button>
+      <div class="car-dots" id="carDots">
+        <button class="dot ativo" data-i="0" aria-label="Imagem 1"></button>
+        <button class="dot" data-i="1" aria-label="Imagem 2"></button>
+        <button class="dot" data-i="2" aria-label="Imagem 3"></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section class="sobre" id="sobre">
+  <div class="container">
+    <div class="grid2">
+      <div>
+        <div class="linha-tec"></div>
+        <h2 class="titulo">Quem <span>Somos</span></h2>
+        <p>A CP Soluções procura responder às necessidades dos seus clientes através de serviços técnicos, atenção ao detalhe e compromisso com a qualidade.</p>
+        <p>O nosso objetivo é ajudar particulares e empresas a manter os seus equipamentos e instalações em boas condições de funcionamento, com um atendimento profissional e soluções adequadas a cada situação.</p>
+        <p>Servimos clientes particulares, restaurantes, hotéis, empresas, oficinas e estabelecimentos comerciais.</p>
+        <a href="#orcamento" class="btn" style="margin-top:14px;">Solicitar Orçamento</a>
+      </div>
+      <div class="img-wrap"><img src="images/slide1.jpg" alt="Equipa técnica da CP Soluções em trabalho"></div>
+    </div>
+  </div>
+</section>
+<!-- SERVICOS -->
+<section class="servicos" id="servicos">
+  <div class="container centro">
+    <div class="linha-tec"></div>
+    <h2 class="titulo">As Nossas <span>Soluções</span></h2>
+    <p class="sub-titulo">Serviços técnicos de reparação, manutenção e assistência, adaptados a cada equipamento e instalação.</p>
+  </div>
+  <div class="container">
+    <div class="grid-serv">
+      <div class="card"><div class="ic-serv">🔥</div><h3>Reparação de Fornos e Equipamentos</h3><p>Diagnóstico e reparação de fornos industriais e equipamentos de cozinha, devolvendo o funcionamento normal.</p><div class="mais"><a href="#orcamento">Pedir orçamento ›</a></div></div>
+      <div class="card"><div class="ic-serv">🛠️</div><h3>Manutenção Preventiva e Corretiva</h3><p>Planos de manutenção para prevenir avarias e corrigir problemas, prolongando a vida útil dos equipamentos.</p><div class="mais"><a href="#orcamento">Pedir orçamento ›</a></div></div>
+      <div class="card"><div class="ic-serv">🔍</div><h3>Diagnóstico e Resolução de Avarias</h3><p>Identificação técnica da causa da avaria e apresentação da solução mais adequada.</p><div class="mais"><a href="#orcamento">Pedir orçamento ›</a></div></div>
+      <div class="card"><div class="ic-serv">🧑‍🔧</div><h3>Assistência Técnica</h3><p>Apoio técnico profissional para equipamentos e instalações, com atendimento atento ao detalhe.</p><div class="mais"><a href="#orcamento">Pedir orçamento ›</a></div></div>
+      <div class="card"><div class="ic-serv">⚡</div><h3>Instalações e Componentes Elétricos</h3><p>Intervenção em quadros, componentes e instalações elétricas, com atenção à segurança.</p><div class="mais"><a href="#orcamento">Pedir orçamento ›</a></div></div>
+      <div class="card"><div class="ic-serv">❄️</div><h3>Refrigeração e Climatização</h3><p>Assistência a equipamentos de refrigeração e climatização, quando aplicável ao seu caso.</p><div class="mais"><a href="#orcamento">Pedir orçamento ›</a></div></div>
+      <div class="card"><div class="ic-serv">🏭</div><h3>Equipamentos Comerciais e Industriais</h3><p>Manutenção e reparação de equipamentos comerciais e industriais, quando aplicável.</p><div class="mais"><a href="#orcamento">Pedir orçamento ›</a></div></div>
+      <div class="card"><div class="ic-serv">➕</div><h3>Outros Serviços Técnicos</h3><p>Outros serviços técnicos disponibilizados pela empresa. Fale connosco sobre a sua necessidade.</p><div class="mais"><a href="#orcamento">Pedir orçamento ›</a></div></div>
+    </div>
+  </div>
+</section>
+<!-- TRABALHOS / GALERIA -->
+<section class="galeria" id="trabalhos">
+  <div class="container centro">
+    <div class="linha-tec"></div>
+    <h2 class="titulo">O Nosso Trabalho <span>em Imagens</span></h2>
+    <p class="sub-titulo">Equipamentos antes e depois da intervenção, diagnósticos e trabalhos de manutenção.</p>
+  </div>
+  <div class="container">
+    <div class="grid-gal">
+      <a href="#lb1" class="gal-item"><img src="images/gal1.jpg" alt="Equipamento antes da intervenção"><div class="cap"><span><b>Antes</b>Equipamento antes da intervenção</span></div></a>
+      <a href="#lb2" class="gal-item"><img src="images/gal2.jpg" alt="Diagnóstico e processo de reparação"><div class="cap"><span><b>Diagnóstico</b>Processo de diagnóstico técnico</span></div></a>
+      <a href="#lb3" class="gal-item"><img src="images/gal3.jpg" alt="Trabalho de manutenção em curso"><div class="cap"><span><b>Manutenção</b>Trabalho de manutenção em curso</span></div></a>
+      <a href="#lb4" class="gal-item"><img src="images/gal4.jpg" alt="Equipamento após a intervenção"><div class="cap"><span><b>Depois</b>Equipamento após a intervenção</span></div></a>
+    </div>
+    <p class="nota-gal">Imagens ilustrativas de demonstração, a substituir por fotografias reais de projetos da CP Soluções.</p>
+  </div>
+</section>
+<div class="lightbox" id="lb1"><a href="#trabalhos" class="fechar" aria-label="Fechar">×</a><img src="images/gal1.jpg" alt="Equipamento antes da intervenção"></div>
+<div class="lightbox" id="lb2"><a href="#trabalhos" class="fechar" aria-label="Fechar">×</a><img src="images/gal2.jpg" alt="Diagnóstico técnico"></div>
+<div class="lightbox" id="lb3"><a href="#trabalhos" class="fechar" aria-label="Fechar">×</a><img src="images/gal3.jpg" alt="Trabalho de manutenção"></div>
+<div class="lightbox" id="lb4"><a href="#trabalhos" class="fechar" aria-label="Fechar">×</a><img src="images/gal4.jpg" alt="Equipamento após a intervenção"></div>
+
+<!-- PORQUE ESCOLHER -->
+<section class="porque">
+  <div class="container centro">
+    <div class="linha-tec"></div>
+    <h2 class="titulo">Porquê Escolher a <span>CP Soluções?</span></h2>
+    <p class="sub-titulo">Compromissos que assumimos com cada cliente.</p>
+  </div>
+  <div class="container">
+    <div class="grid-porque">
+      <div class="pq"><div class="ic">🧑‍💼</div><div><b>Atendimento Profissional</b><span>Tratamos cada pedido com seriedade e respeito pelo cliente.</span></div></div>
+      <div class="pq"><div class="ic">🔎</div><div><b>Avaliação Técnica Cuidadosa</b><span>Analisamos o equipamento antes de propor qualquer solução.</span></div></div>
+      <div class="pq"><div class="ic">📄</div><div><b>Orçamentos Claros</b><span>Propostas transparentes, sem custos escondidos.</span></div></div>
+      <div class="pq"><div class="ic">🛡️</div><div><b>Atenção à Segurança</b><span>Trabalhamos com cuidado e respeito pelas normas de segurança.</span></div></div>
+      <div class="pq"><div class="ic">💬</div><div><b>Comunicação Transparente</b><span>Mantemos o cliente informado em cada etapa do serviço.</span></div></div>
+      <div class="pq"><div class="ic">🎯</div><div><b>Soluções Adequadas</b><span>Propomos a solução certa para a necessidade de cada cliente.</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- COMO FUNCIONA -->
+<section>
+  <div class="container centro">
+    <div class="linha-tec"></div>
+    <h2 class="titulo">Como Funciona o <span>Atendimento</span></h2>
+    <p class="sub-titulo">Um processo simples e transparente, do primeiro contacto à execução.</p>
+  </div>
+  <div class="container">
+    <div class="passos">
+      <div class="passo"><div class="n">1</div><h3>Contacto</h3><p>O cliente explica a sua necessidade por formulário, telefone ou WhatsApp.</p></div>
+      <div class="passo"><div class="n">2</div><h3>Avaliação</h3><p>Recolhem-se as informações necessárias sobre o equipamento ou serviço.</p></div>
+      <div class="passo"><div class="n">3</div><h3>Orçamento</h3><p>Apresenta-se a proposta adequada ao trabalho a realizar.</p></div>
+      <div class="passo"><div class="n">4</div><h3>Execução</h3><p>Após aprovação, agenda-se e executa-se o serviço acordado.</p></div>
+    </div>
+  </div>
+</section>
+<!-- ORCAMENTO -->
+<section class="orcamento" id="orcamento">
+  <div class="container">
+    <div class="form-grid-wrap">
+      <div class="form-info">
+        <div class="linha-tec"></div>
+        <h2 class="titulo">Solicitar <span>Orçamento</span></h2>
+        <p>Preencha o formulário com os detalhes do seu equipamento e necessidade. Entraremos em contacto com uma proposta adequada ao trabalho.</p>
+        <div class="pill"><span class="ic">📞</span> 947 773 240</div>
+        <div class="pill"><span class="ic">✉️</span> caculetepedro029@gmail.com</div>
+        <div class="pill"><span class="ic">📍</span> Luanda, Talatona</div>
+      </div>
+      <form class="orc" id="orcForm">
+        <div class="fg">
+          <div><label>Nome completo <span class="req">*</span></label><input type="text" name="Nome" placeholder="O seu nome" required></div>
+          <div><label>Telefone <span class="req">*</span></label><input type="tel" name="Telefone" placeholder="9XX XXX XXX" required></div>
+          <div><label>E-mail (opcional)</label><input type="email" name="Email" placeholder="email@exemplo.com"></div>
+          <div><label>Empresa (opcional)</label><input type="text" name="Empresa" placeholder="Nome da empresa"></div>
+          <div><label>Tipo de serviço <span class="req">*</span></label>
+            <select name="Tipo de servico" required>
+              <option value="" disabled selected>Selecione</option>
+              <option>Reparação de fornos e equipamentos</option>
+              <option>Manutenção preventiva e corretiva</option>
+              <option>Diagnóstico e resolução de avarias</option>
+              <option>Assistência técnica</option>
+              <option>Instalações e componentes elétricos</option>
+              <option>Refrigeração e climatização</option>
+              <option>Equipamentos comerciais e industriais</option>
+              <option>Outro</option>
+            </select>
+          </div>
+          <div><label>Equipamento ou instalação</label><input type="text" name="Equipamento" placeholder="Ex.: forno industrial"></div>
+          <div class="full"><label>Localização do serviço <span class="req">*</span></label><input type="text" name="Localizacao" placeholder="Bairro / zona em Luanda" required></div>
+          <div class="full"><label>Descrição do problema ou necessidade <span class="req">*</span></label><textarea name="Descricao" placeholder="Descreva a avaria ou o serviço pretendido..." required></textarea></div>
+          <div class="full"><label>Fotografias</label><div style="background:var(--preto2);border:1px dashed var(--borda);border-radius:7px;padding:12px 14px;color:var(--metal);font-size:.86rem;">📎 Depois de abrir o WhatsApp, pode anexar fotografias do equipamento diretamente na conversa.</div></div>
+        </div>
+        <div class="consent"><input type="checkbox" name="Consentimento" value="Sim" id="consent" required><label for="consent" style="margin:0;font-weight:400;">Autorizo o tratamento dos meus dados para efeitos de resposta a este pedido, conforme a <a href="privacidade.html" target="_blank">política de privacidade</a>. <span class="req">*</span></label></div>
+        <button type="submit" class="btn wpp" style="width:100%;justify-content:center;"><span class="ic">●</span> Enviar Pedido pelo WhatsApp</button>
+        <p id="orcMsg" style="display:none;text-align:center;margin-top:14px;color:#25D366;font-weight:600;font-size:.9rem;">✔ A abrir o WhatsApp com o seu pedido...</p>
+      </form>
+    </div>
+  </div>
+</section>
+<!-- CONTACTOS -->
+<section class="contactos" id="contactos">
+  <div class="container centro">
+    <div class="linha-tec"></div>
+    <h2 class="titulo">Contactos e <span>Localização</span></h2>
+    <p class="sub-titulo">Fale connosco pelo canal que preferir. Estamos à sua disposição.</p>
+  </div>
+  <div class="container">
+    <div class="grid2">
+      <div class="info-list">
+        <a href="tel:+244947773240" class="info-item"><div class="ic">📞</div><div><b>Telefone</b><span>947 773 240</span></div></a>
+        <a href="https://wa.me/244947773240?text=Ol%C3%A1%2C%20CP%20Solu%C3%A7%C3%B5es.%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20um%20servi%C3%A7o%20t%C3%A9cnico." class="info-item" target="_blank" rel="noopener"><div class="ic">💬</div><div><b>WhatsApp</b><span>947 773 240</span></div></a>
+        <a href="mailto:caculetepedro029@gmail.com" class="info-item"><div class="ic">✉️</div><div><b>E-mail</b><span>caculetepedro029@gmail.com</span></div></a>
+        <div class="info-item"><div class="ic">📍</div><div><b>Área de Atendimento</b><span>Luanda, Talatona</span></div></div>
+        <div class="info-item"><div class="ic">🕒</div><div><b>Horário</b><span>Segunda a Sábado</span></div></div>
+      </div>
+      <div class="mapa-box">
+        <iframe title="Mapa Talatona, Luanda" src="https://www.google.com/maps?q=Talatona,+Luanda,+Angola&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq">
+  <div class="container centro">
+    <div class="linha-tec"></div>
+    <h2 class="titulo">Perguntas <span>Frequentes</span></h2>
+    <p class="sub-titulo">Respostas às dúvidas mais comuns dos nossos clientes.</p>
+  </div>
+  <div class="container faq-wrap">
+    <details open><summary>Como posso solicitar um orçamento?</summary><div class="resp">Pode preencher o formulário “Solicitar Orçamento” neste site, ligar para o nosso telefone ou enviar mensagem pelo WhatsApp. Explique a sua necessidade e entraremos em contacto.</div></details>
+    <details><summary>Que informações devo enviar sobre a avaria?</summary><div class="resp">Indique o tipo de equipamento, a descrição do problema e a localização do serviço. Se possível, anexe fotografias — ajuda-nos a avaliar melhor o caso.</div></details>
+    <details><summary>A empresa presta serviços a empresas e particulares?</summary><div class="resp">Sim. Atendemos clientes particulares, restaurantes, hotéis, empresas, oficinas e estabelecimentos comerciais.</div></details>
+    <details><summary>Como é feita a avaliação do equipamento?</summary><div class="resp">Recolhemos as informações necessárias sobre o equipamento e a avaria para apresentar uma proposta adequada ao trabalho a realizar.</div></details>
+    <details><summary>Como posso agendar uma intervenção?</summary><div class="resp">Após a aprovação do orçamento, combinamos consigo a data e executamos o serviço acordado.</div></details>
+  </div>
+</section>
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-col">
+        <div class="foot-logo"><img src="images/logo.png" alt="Logo CP Soluções"><span>CP <b style="color:var(--laranja)">Soluções</b></span></div>
+        <p class="foot-desc">Reparação, manutenção e assistência técnica a equipamentos e instalações. Profissionalismo e compromisso com cada cliente.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Serviços</h4>
+        <ul>
+          <li><a href="#servicos">Reparação de fornos</a></li>
+          <li><a href="#servicos">Manutenção</a></li>
+          <li><a href="#servicos">Diagnóstico de avarias</a></li>
+          <li><a href="#servicos">Instalações elétricas</a></li>
+          <li><a href="#servicos">Refrigeração e climatização</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>Contactos</h4>
+        <ul>
+          <li><a href="tel:+244947773240">📞 947 773 240</a></li>
+          <li><a href="https://wa.me/244947773240" target="_blank" rel="noopener">💬 WhatsApp</a></li>
+          <li><a href="mailto:caculetepedro029@gmail.com">✉️ E-mail</a></li>
+          <li>📍 Luanda, Talatona</li>
+          <li><a href="privacidade.html">Política de Privacidade</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>&copy; 2026 CP Soluções. Todos os direitos reservados.</span>
+      <span><a href="privacidade.html">Privacidade</a> &nbsp;·&nbsp; <a href="#inicio">Voltar ao topo</a></span>
+    </div>
+  </div>
+</footer>
+
+<!-- WHATSAPP FLUTUANTE -->
+<a href="https://wa.me/244947773240?text=Ol%C3%A1%2C%20CP%20Solu%C3%A7%C3%B5es.%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20um%20servi%C3%A7o%20t%C3%A9cnico." class="wpp-float" target="_blank" rel="noopener" aria-label="Falar com a CP Soluções no WhatsApp"><span class="ic">●</span><span class="txt">Falar com a CP Soluções</span></a>
+
+<script>
+(function(){
+  "use strict";
+  // Menu móvel
+  var mb=document.getElementById('menuBtn'), mn=document.getElementById('menu');
+  if(mb&&mn){
+    mb.addEventListener('click',function(){
+      var open=mn.classList.toggle('aberto');
+      mb.setAttribute('aria-expanded',open?'true':'false');
+    });
+    mn.addEventListener('click',function(e){
+      if(e.target.tagName==='A'){mn.classList.remove('aberto');mb.setAttribute('aria-expanded','false');}
+    });
+  }
+  // Carrossel
+  var car=document.getElementById('carrossel');
+  if(car){
+    var slides=car.querySelectorAll('.slide'),
+        dots=car.querySelectorAll('.dot'),
+        idx=0,timer=null,DUR=5000;
+    function show(n){
+      idx=(n+slides.length)%slides.length;
+      slides.forEach(function(s,i){s.classList.toggle('ativo',i===idx);});
+      dots.forEach(function(d,i){d.classList.toggle('ativo',i===idx);});
+    }
+    function next(){show(idx+1);}
+    function prev(){show(idx-1);}
+    function start(){stop();timer=setInterval(next,DUR);}
+    function stop(){if(timer){clearInterval(timer);timer=null;}}
+    var bn=document.getElementById('carNext'),bp=document.getElementById('carPrev');
+    if(bn)bn.addEventListener('click',function(){next();start();});
+    if(bp)bp.addEventListener('click',function(){prev();start();});
+    dots.forEach(function(d){d.addEventListener('click',function(){show(parseInt(d.getAttribute('data-i'),10));start();});});
+    car.addEventListener('mouseenter',stop);
+    car.addEventListener('mouseleave',start);
+    start();
+  }
+  // Formulário -> WhatsApp
+  var f=document.getElementById('orcForm');
+  if(f){
+    f.addEventListener('submit',function(e){
+      e.preventDefault();
+      var el=f.elements;
+      function v(n){return el[n]&&el[n].value?el[n].value.trim():'';}
+      var linhas=[
+        '*Novo Pedido de Or\u00e7amento \u2014 CP Solu\u00e7\u00f5es*','',
+        '\u2022 Nome: '+v('Nome'),
+        '\u2022 Telefone: '+v('Telefone')
+      ];
+      if(v('Email')) linhas.push('\u2022 E-mail: '+v('Email'));
+      if(v('Empresa')) linhas.push('\u2022 Empresa: '+v('Empresa'));
+      linhas.push('\u2022 Tipo de servi\u00e7o: '+v('Tipo de servico'));
+      if(v('Equipamento')) linhas.push('\u2022 Equipamento: '+v('Equipamento'));
+      linhas.push('\u2022 Localiza\u00e7\u00e3o: '+v('Localizacao'));
+      linhas.push('\u2022 Descri\u00e7\u00e3o: '+v('Descricao'));
+      var texto=linhas.join('\n');
+      var url='https://wa.me/244947773240?text='+encodeURIComponent(texto);
+      var msg=document.getElementById('orcMsg');
+      if(msg) msg.style.display='block';
+      window.open(url,'_blank');
+    });
+  }
+})();
+</script>
+</body>
+</html>
